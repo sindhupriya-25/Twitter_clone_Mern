@@ -1,0 +1,4 @@
+npm init -y - to install packagae.json
+npm i express mongoose dotenv - packages
+npm i -D nodemon
+npm i jsonwebtoken bcryptjs cors cookie-parser cloudinary
